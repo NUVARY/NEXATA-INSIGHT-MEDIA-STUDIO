@@ -433,9 +433,10 @@ body {
 
 /* diseño-y-desarrollo */
 .diseño-y-desarrollo {
-  padding: 12px;
-  text-decoration: none;
   display: block;
+  padding: 12px;
+  margin-top: 20px;
+  text-decoration: none;
   background: #f0f2f5;
   color: black;
   border-radius: 8px;
@@ -445,23 +446,7 @@ body {
 
 .diseño-y-desarrollo:hover {
   background: #e4e6eb;
-
-  box-shadow:
-    0 3px 8px rgba(0, 0, 0, 0.15);
-}
-.diseño-y-desarrollo {
-  margin-top: 20px;
-}
-
-.diseño-y-desarrollo ul {
-  list-style: none;
-
-  padding: 0;
-  margin: 0;
-}
-
-.diseño-y-desarrollo li {
-  margin-bottom: 10px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
 }
 
 
