@@ -432,7 +432,7 @@ body {
 
 
 /* diseño-y-desarrollo */
-.diseño-y-desarrollo {
+.diseño-y-desarrollo a {
   padding: 12px;
   text-decoration: none;
   display: block;
@@ -443,12 +443,27 @@ body {
   transition: 0.3s;
 }
 
-.diseño-y-desarrollo:hover {
+.diseño-y-desarrollo a:hover {
   background: #e4e6eb;
 
   box-shadow:
     0 3px 8px rgba(0, 0, 0, 0.15);
 }
+.diseño-y-desarrollo {
+  margin-top: 20px;
+}
+
+.diseño-y-desarrollo ul {
+  list-style: none;
+
+  padding: 0;
+  margin: 0;
+}
+
+.diseño-y-desarrollo li {
+  margin-bottom: 10px;
+}
+
 
 
 
