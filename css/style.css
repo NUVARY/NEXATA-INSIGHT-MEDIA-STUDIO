@@ -443,7 +443,7 @@ body {
   transition: 0.3s;
 }
 
-.diseño-y-desarrollo a:hover {
+.diseño-y-desarrollo:hover {
   background: #e4e6eb;
 
   box-shadow:
