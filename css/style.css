@@ -433,10 +433,7 @@ body {
 
 /* diseño-y-desarrollo */
 .diseño-y-desarrollo {
-  width: 100%;
-  max-width: 250px;
   padding: 12px;
-  margin-top: 5px;
   text-decoration: none;
   display: block;
   background: #f0f2f5;
