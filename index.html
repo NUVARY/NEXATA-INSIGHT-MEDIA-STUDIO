@@ -769,5 +769,52 @@
 
 </script>
 
+<script>
+/* =========================================================
+   FUNCIONAMIENTO DEL MENÚ DE CONTENIDOS
+   ========================================================= */
+
+const abrirMenu = document.getElementById("abrirMenuContenidos");
+const cerrarMenu = document.getElementById("cerrarMenuContenidos");
+const panelMenu = document.getElementById("panelContenidos");
+const overlayMenu = document.getElementById("overlayContenidos");
+
+function mostrarMenuContenidos() {
+  panelMenu.classList.add("activo");
+  overlayMenu.classList.add("activo");
+  document.body.style.overflow = "hidden";
+
+  abrirMenu.setAttribute("aria-expanded", "true");
+}
+
+function ocultarMenuContenidos() {
+  panelMenu.classList.remove("activo");
+  overlayMenu.classList.remove("activo");
+  document.body.style.overflow = "";
+
+  abrirMenu.setAttribute("aria-expanded", "false");
+}
+
+abrirMenu.addEventListener("click", mostrarMenuContenidos);
+
+cerrarMenu.addEventListener("click", ocultarMenuContenidos);
+
+overlayMenu.addEventListener("click", ocultarMenuContenidos);
+
+/* CERRAR CON ESCAPE */
+
+document.addEventListener("keydown", function(event) {
+  if (event.key === "Escape") {
+    ocultarMenuContenidos();
+  }
+});
+
+/* CERRAR AL SELECCIONAR UNA CATEGORÍA */
+
+document.querySelectorAll(".lista-contenidos a").forEach(function(enlace) {
+  enlace.addEventListener("click", ocultarMenuContenidos);
+});
+</script>
+
 </body>
 </html>
