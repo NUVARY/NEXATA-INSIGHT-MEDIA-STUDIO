@@ -425,13 +425,7 @@ body {
 
   text-align: center;
 }
-
-
-
-
-
-
-/* CAJA PRINCIPAL */
+/* diseño y desarrollo */
 .diseño-y-desarrollo {
   display: block;
   padding: 12px;
@@ -463,12 +457,6 @@ body {
   background: #e4e6eb;
   box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
 }
-
-
-
-
-
-
 /* BOTÓN CATEGORÍAS */
 
 .menu-categorias summary {
