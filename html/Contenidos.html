@@ -213,5 +213,19 @@ Descubre una selección de productos de tecnología y computación que pueden se
 
     </main>
     <script src="../JS/header.js"></script>
+    <script>
+document.addEventListener("DOMContentLoaded", function () {
+    const parametros = new URLSearchParams(window.location.search);
+    const categoria = parametros.get("categoria");
+
+    if (categoria) {
+        const filtro = document.getElementById(categoria);
+
+        if (filtro && filtro.type === "radio") {
+            filtro.checked = true;
+        }
+    }
+});
+</script>
 </body>
 </html>
