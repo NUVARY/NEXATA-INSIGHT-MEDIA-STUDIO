@@ -431,33 +431,37 @@ body {
 
 
 
-/* DISEÑO Y DESARROLLO */
+/* CAJA PRINCIPAL */
 .diseño-y-desarrollo {
+  display: block;
+  padding: 12px;
   margin-top: 20px;
+  background: #f0f2f5;
+  color: black;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: 0.3s;
 }
 
-/* ENLACES INTERNOS */
+/* BOTONES INTERNOS */
 .diseño-y-desarrollo a {
   display: block;
   padding: 12px;
   margin-bottom: 10px;
-
   background: #f0f2f5;
   color: black;
-
   text-decoration: none;
   border-radius: 8px;
   font-weight: bold;
-
   transition: 0.3s;
 }
 
-/* EFECTO HOVER */
+/* EFECTO AL PASAR EL CURSOR */
+.diseño-y-desarrollo:hover,
 .diseño-y-desarrollo a:hover {
   background: #e4e6eb;
-
-  box-shadow:
-    0 3px 8px rgba(0, 0, 0, 0.15);
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
 }
 
 
