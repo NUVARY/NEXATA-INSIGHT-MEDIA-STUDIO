@@ -1,0 +1,287 @@
+
+:root {
+    --bg: #f4f6f8;
+    --surface: #ffffff;
+    --text: #202631;
+    --muted: #697586;
+    --line: #e7ebf0;
+    --accent: #315efb;
+    --accent-dark: #2449d8;
+    --radius: 18px;
+    --shadow: 0 8px 30px rgba(25, 35, 50, .06);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: Inter, "Segoe UI", Roboto, Arial, sans-serif;
+    line-height: 1.8;
+    -webkit-font-smoothing: antialiased;
+}
+
+.site {
+    width: min(1160px, calc(100% - 36px));
+    margin: 0 auto;
+}
+
+/* ENCABEZADO */
+
+.site-header {
+    padding: 34px 0 28px;
+    margin-bottom: 30px;
+    border-bottom: 1px solid var(--line);
+}
+
+.site-brand {
+    color: var(--text);
+    text-decoration: none;
+    font-size: 1.8rem;
+    font-weight: 800;
+    letter-spacing: -.06em;
+}
+
+.site-brand span {
+    color: var(--accent);
+}
+
+.site-header p {
+    margin: 3px 0 0;
+    color: var(--muted);
+    font-size: .92rem;
+}
+
+/* DISTRIBUCIÓN */
+
+.post-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 270px;
+    gap: 30px;
+    align-items: start;
+}
+
+/* CONTENIDO PRINCIPAL */
+
+.post-main {
+    min-width: 0;
+    padding: 28px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+/* PORTADA */
+
+.post-cover {
+    display: block;
+    width: 100%;
+    max-height: 430px;
+    object-fit: cover;
+    border-radius: 13px;
+    margin: 0 0 30px;
+}
+
+/* ARTÍCULO */
+
+.blog-content h1 {
+    margin: 0 0 24px;
+    font-size: clamp(2rem, 4vw, 2.8rem);
+    line-height: 1.2;
+    letter-spacing: -.045em;
+}
+
+.blog-content h2 {
+    margin: 42px 0 14px;
+    font-size: 1.55rem;
+    line-height: 1.35;
+    letter-spacing: -.025em;
+}
+
+.blog-content h3 {
+    margin: 28px 0 8px;
+    font-size: 1.15rem;
+}
+
+.blog-content p {
+    margin: 0 0 20px;
+}
+
+.blog-content ul,
+.blog-content ol {
+    padding-left: 1.4rem;
+    margin: 0 0 24px;
+}
+
+.blog-content li {
+    padding: 3px 0;
+}
+
+.blog-content a {
+    color: var(--accent);
+    text-decoration: none;
+    text-underline-offset: 3px;
+}
+
+.blog-content a:hover {
+    text-decoration: underline;
+}
+
+/* REFLEXIÓN DESTACADA */
+
+.blog-content blockquote {
+    margin: 28px 0;
+    padding: 20px 24px;
+    border-left: 4px solid var(--accent);
+    background: #f3f6ff;
+    border-radius: 0 12px 12px 0;
+    font-size: 1.08rem;
+}
+
+/* PODCAST */
+
+.podcast-invitacion {
+    margin: 0 0 34px;
+    padding: 24px;
+    background: #f5f7ff;
+    border: 1px solid #e5eaff;
+    border-radius: 15px;
+}
+
+.podcast-invitacion h2 {
+    margin: 0 0 12px;
+    font-size: 1.25rem;
+}
+
+.podcast-invitacion p {
+    margin: 0 0 12px;
+}
+
+.podcast-lema {
+    color: var(--muted);
+    font-size: .88rem;
+}
+
+/* BOTÓN */
+
+.btn-leer {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 11px 18px;
+    color: #fff !important;
+    background: var(--accent);
+    border-radius: 9px;
+    font-weight: 700;
+    text-decoration: none !important;
+    transition: background .2s ease, transform .2s ease;
+}
+
+.btn-leer:hover {
+    background: var(--accent-dark);
+    transform: translateY(-1px);
+}
+
+/* BARRA LATERAL */
+
+.post-sidebar {
+    position: sticky;
+    top: 24px;
+}
+
+.sidebar-card {
+    padding: 24px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+.sidebar-label {
+    color: var(--accent);
+    font-size: .75rem;
+    font-weight: 800;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+}
+
+.sidebar-card h2 {
+    margin: 12px 0 8px;
+    font-size: 1.25rem;
+    line-height: 1.35;
+}
+
+.sidebar-card p {
+    margin: 0;
+    color: var(--muted);
+    font-size: .94rem;
+}
+
+/* PIE DE PÁGINA */
+
+.site-footer {
+    padding: 30px 0 40px;
+    color: var(--muted);
+    text-align: center;
+    font-size: .85rem;
+}
+
+/* TABLET */
+
+@media (max-width: 850px) {
+    .post-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .post-sidebar {
+        position: static;
+    }
+}
+
+/* MÓVILES */
+
+@media (max-width: 600px) {
+    .site {
+        width: min(100% - 22px, 760px);
+    }
+
+    .site-header {
+        padding: 24px 0 20px;
+        margin-bottom: 16px;
+    }
+
+    .post-main {
+        padding: 18px;
+        border-radius: 14px;
+    }
+
+    .post-cover {
+        max-height: 260px;
+        margin-bottom: 22px;
+    }
+
+    .blog-content h1 {
+        font-size: 1.9rem;
+    }
+
+    .blog-content h2 {
+        margin-top: 32px;
+        font-size: 1.35rem;
+    }
+
+    .podcast-invitacion {
+        padding: 18px;
+    }
+
+    .sidebar-card {
+        padding: 20px;
+    }
+}
