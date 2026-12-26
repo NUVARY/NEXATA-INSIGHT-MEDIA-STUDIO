@@ -1,3 +1,4 @@
+
 /* ========================================
    HEADER GLOBAL
    ======================================== */
@@ -20,9 +21,11 @@
   padding: 10px 0;
   display: flex;
   align-items: center;
+  justify-content: center;
   border-radius: 50px;
   width: calc(100% - 30px);
   margin: 15px auto;
+  position: relative;
 }
 
 
@@ -31,113 +34,46 @@
    ======================================== */
 
 .logo {
-
   font-size: 18px;
-
   font-weight: bold;
-
   padding: 8px 12px;
-
   border-radius: 50px;
-
   transition: 0.3s;
-
 }
 
 
 /* ========================================
-   CENTRO
+   CENTRO DEL HEADER GLOBAL
    ======================================== */
 
-.header-centro {
-
-  flex: 1;
-
-  text-align: center;
-
-}
-
-
-.logo.escritorio,
-.logo.escritorio:visited,
-.logo.escritorio:hover,
-.logo.escritorio:active {
-
-  text-decoration: none;
-
-  color: black;
-
-  margin-left: 100px;
-
+.header-global-centro {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 
 /* ========================================
-   IZQUIERDA
+   LOGO DENNIS PALMA
    ======================================== */
-
-.header-izquierda {
-
-  flex: 1;
-
-}
-
 
 .logo-nexata.escritorio {
-
+  display: block;
   width: 380px;
-
   height: auto;
-
-  margin-left: 20px;
-
+  margin: 0 auto;
 }
 
 
 /* ========================================
-   MENÚ ESCRITORIO
+   OCULTAR ELEMENTOS ANTERIORES
    ======================================== */
 
+.header-izquierda,
+.header-centro,
 .menu-escritorio {
-
-  flex: 1;
-
-  text-align: right;
-
-  display: block;
-
-  margin-right: 20px;
-
-}
-
-
-.menu-escritorio a {
-
-  color: black;
-
-  font-weight: bold;
-
-  margin-left: 15px;
-
-  text-decoration: none;
-
-  padding: 8px 12px;
-
-  font-size: 18px;
-
-  border-radius: 50px;
-
-  transition: 0.3s;
-
-}
-
-
-.menu-escritorio a:hover {
-
-  background: #f0f2f5;
-
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.20);
-
+  display: none;
 }
 
 
@@ -146,11 +82,8 @@
    ======================================== */
 
 .logo:hover {
-
   background: #f0f2f5;
-
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.20);
-
 }
 
 
@@ -159,32 +92,20 @@
    ======================================== */
 
 .menu a {
-
   color: black;
-
   font-weight: bold;
-
   margin-left: 15px;
-
   text-decoration: none;
-
   padding: 8px 12px;
-
   font-size: 18px;
-
   border-radius: 50px;
-
   transition: 0.3s;
-
 }
 
 
 .menu a:hover {
-
   background: #f0f2f5;
-
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.20);
-
 }
 
 
@@ -193,23 +114,15 @@
    ======================================== */
 
 .logo-movil {
-
   display: none;
-
 }
-
 
 .menu-movil {
-
   display: none;
-
 }
 
-
 .movil {
-
   display: none;
-
 }
 
 
@@ -223,16 +136,13 @@
   /* OCULTAR ESCRITORIO */
 
   .header-escritorio {
-
     display: none;
-
   }
 
 
   /* MOSTRAR MÓVIL */
 
   .header-movil {
-
     padding: 10px 15px;
     justify-content: space-between;
     gap: 0;
@@ -246,105 +156,74 @@
 
 
   .escritorio {
-
     display: none;
-
   }
 
 
   .movil {
-
     display: block;
-
   }
 
 
   /* LOGO MÓVIL */
 
   .logo-nexata.movil {
-
     width: 30px !important;
-
     height: auto !important;
-
     max-width: 30px !important;
-
     margin: 0;
-
   }
 
 
   /* NOMBRE */
 
   .logo-movil {
-
     font-family: 'Orbitron', sans-serif;
-
     font-size: 9px;
-
     font-weight: 900;
-
     letter-spacing: 0.5px;
-
     display: block;
-
     margin-left: 5px;
-
   }
 
 
   /* OCULTAR MENÚ ESCRITORIO */
 
   .menu-escritorio {
-
     display: none;
-
   }
 
 
   /* MENÚ MÓVIL */
 
   .menu-movil {
-
     display: flex;
     align-items: center;
     gap: 8px;
     margin-left: auto;
-
   }
 
 
-.menu-movil a {
-
-    color: black; /*si*/
-
-    text-decoration: none; /*si*/
-
+  .menu-movil a {
+    color: black;
+    text-decoration: none;
     align-items: center;
-
     display: flex;
-
     justify-content: center;
-
-    background: #f0f2f5;  /*si*/
-
-    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12); /*si*/
-
-    border-radius: 50px; /*si*/
-
-    width: 36px; /*si*/
-
-    height: 36px; /*si*/
-
+    background: #f0f2f5;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+    border-radius: 50px;
+    width: 36px;
+    height: 36px;
   }
+
 
   .btn-feed img,
   .btn-contenidos img,
-  .btn-perfil img{
+  .btn-perfil img {
     width: 18px;
     height: 18px;
     display: block;
-}
-
+  }
 
 }
