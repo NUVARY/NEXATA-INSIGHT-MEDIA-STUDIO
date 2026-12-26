@@ -1018,3 +1018,12 @@ width: 100%;
   }
 
 }
+/* FONDO BLANCO SOLO PARA INFORMACIÓN Y PERFIL */
+
+.boton-info img,
+.boton-perfil img {
+  background: #ffffff;
+  padding: 6px;
+  border-radius: 10px;
+  box-sizing: border-box;
+}
