@@ -427,6 +427,36 @@ body {
 }
 
 
+
+
+
+
+/* diseño-y-desarrollo */
+.diseño-y-desarrollo {
+  width: 100%;
+  max-width: 250px;
+  padding: 12px;
+  margin-top: 5px;
+  text-decoration: none;
+  display: block;
+  background: #f0f2f5;
+  color: black;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.diseño-y-desarrollo a:hover {
+  background: #e4e6eb;
+
+  box-shadow:
+    0 3px 8px rgba(0, 0, 0, 0.15);
+}
+
+
+
+
+
 /* BOTÓN CATEGORÍAS */
 
 .menu-categorias summary {
