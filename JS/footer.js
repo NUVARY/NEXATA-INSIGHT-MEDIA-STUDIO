@@ -109,7 +109,7 @@ document.addEventListener("DOMContentLoaded", () => {
     <div class="footer-contenido">
 
       <div class="footer-titulo">
-        NEXATA INSIGHT MEDIA STUDIO
+        DENNISPALMA
       </div>
 
       <nav class="footer-enlaces">
@@ -137,7 +137,7 @@ document.addEventListener("DOMContentLoaded", () => {
       </nav>
 
       <div class="footer-copy">
-        © ${new Date().getFullYear()} NEXATA INSIGHT MEDIA STUDIO
+        © ${new Date().getFullYear()} DENNISPALMA
       </div>
 
     </div>
