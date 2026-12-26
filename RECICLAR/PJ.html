@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PJ.MoisèsBlogs</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ==================== -->
+    <!-- HEADER -->
+    <!-- ==================== -->
+
+    <header class="header">
+
+        <div class="logo">
+            PJ.MoisèsBlogs
+        </div>
+
+        <nav class="menu">
+            <a href="Perfil/perfil.html">PERFIL</a>
+        </nav>
+
+    </header>
+
+
+    <!-- ==================== -->
+    <!-- CONTENEDOR PRINCIPAL -->
+    <!-- ==================== -->
+
+    <main class="container">
+
+
+        <!-- ==================== -->
+        <!-- PERFIL -->
+        <!-- ==================== -->
+
+        <aside class="perfil">
+
+            <h1>BIENVENIDOS</h1>
+
+            <p>
+                Hola, seguimos mejorando el sitio web para usted.
+            </p>
+
+            <p>
+                <strong>23/08/2026</strong><br>
+                Actualizaciones
+            </p>
+
+            <div class="menu-perfil">
+                <Ul>
+                 <li><a href="https://nuvary.github.io/DENNIS/">DΞNNIS+</a></li>
+                 <li><a href="https://nuvary.github.io/NEXATA-INSIGHT-MEDIA-STUDIO/">NEXATA INSIGHT MEDIA STUDIO</a></li>
+                 <li><a href="https://nuvary.github.io/NUVARY-ECOSYSTEM-v3.1/">NUVARY</a></li>
+                </Ul>
+            </div>
+
+        </aside>
+
+
+        <!-- ==================== -->
+        <!-- FEED -->
+        <!-- ==================== -->
+
+        <section class="feed">
+
+            <!-- PUBLICACIÓN -->
+
+            <div class="publicacion">
+
+                <h4>✍️ PJ Moisés Blogs</h4>
+
+                <h1>👋 Bienvenidos a PJ Moisés</h1>
+
+                <!-- TEXTO VISIBLE -->
+
+                <p>
+                    Ideas, opiniones, creatividad y contenido digital. 🌐📚
+                    Un espacio para compartir pensamientos, descubrir nuevas ideas, 
+                    explorar el mundo digital y expresar mi perspectiva sobre diversos temas. 🚀
+                    💡 Creatividad | 📰 Información | 🌎 Tecnología | ✨ Inspiración
+                </p>
+
+
+                <!-- CONTENIDO OCULTO -->
+
+                <div class="contenido-extra">
+
+                    <p>
+                        PJ Moisés Blogs es un espacio digital personal dedicado a compartir ideas, 
+                        opiniones, conocimientos y contenidos de interés general. Su propósito es 
+                        explorar diferentes temas relacionados con la tecnología, la innovación, 
+                        la creatividad, la cultura y el mundo digital, ofreciendo una perspectiva 
+                        propia sobre los acontecimientos y tendencias que forman parte de nuestro entorno.
+                        Este proyecto nace como una iniciativa para expresar ideas, fomentar la curiosidad 
+                        y descubrir nuevas formas de comprender la información. A través de contenidos digitales, 
+                        busca conectar el pensamiento, la creatividad y el conocimiento, promoviendo el aprendizaje 
+                        continuo y el intercambio de perspectivas.
+                        Más que un blog, PJ Moisés Blogs representa un espacio de expresión personal, 
+                        donde las ideas se transforman en contenido y cada tema ofrece una oportunidad
+                         para aprender, reflexionar y descubrir algo nuevo.
+                        Ideas que inspiran, opiniones que expresan y contenido que conecta.
+                    </p>
+
+                </div>
+
+
+                <!-- BOTÓN LEER MÁS -->
+
+                <button
+                    class="boton-leer"
+                    onclick="leerMas(this)">
+                    Leer más
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==================== -->
+        <!-- CATEGORÍAS -->
+        <!-- ==================== -->
+
+        <aside class="categorias">
+
+            <details class="menu-categorias">
+
+                <summary>
+                    Categorías
+                </summary>
+
+                <a href="#">
+                    Contenidos
+                </a>
+
+                <a href="Imágenes/Imágenes.html">
+                   Imágenes
+                </a>
+
+            </details>
+
+        </aside>
+
+    </main>
+
+
+    <!-- ==================== -->
+    <!-- BUZÓN DE QUEJAS -->
+    <!-- ==================== -->
+
+    <details class="buzon-desplegable">
+
+        <summary>
+            Buzón de Quejas
+        </summary>
+
+        <form
+            action="mailto:diamantesdmpj@gmail.com"
+            method="post"
+            enctype="text/plain">
+
+            <textarea
+                name="queja"
+                placeholder="Escribe tu queja aquí..."
+                required></textarea>
+
+            <button type="submit">
+                Enviar
+            </button>
+
+        </form>
+
+    </details>
+
+
+    <!-- ==================== -->
+    <!-- BOTÓN WHATSAPP -->
+    <!-- ==================== -->
+
+    <a
+        href="https://wa.me/639121088486?text=Hello%20I%20contact%20you%20from%20the%20website"
+        class="whatsapp">
+        💬
+    </a>
+
+
+    <!-- ==================== -->
+    <!-- JAVASCRIPT -->
+    <!-- ==================== -->
+
+    <script>
+
+        function leerMas(boton) {
+
+            const contenido = boton.previousElementSibling;
+
+            if (contenido.style.display === "block") {
+
+                contenido.style.display = "none";
+                boton.textContent = "Leer más";
+
+            } else {
+
+                contenido.style.display = "block";
+                boton.textContent = "Leer menos";
+
+            }
+
+        }
+
+    </script>
+
+</body>
+
+</html>
